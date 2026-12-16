@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAJHA AI | Smart Business Automation</title>
+<meta name="description" content="SAJHA AI helps businesses automate customer communication and improve customer support.">
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0b0b;
+  color: #fff;
+  line-height: 1.7;
+}
+header {
+  padding: 25px 8%;
+  border-bottom: 1px solid #292929;
+}
+.logo { font-size: 25px; font-weight: bold; letter-spacing: 2px; }
+main { max-width: 850px; margin: 100px auto; padding: 25px; }
+h1 { font-size: 52px; line-height: 1.15; }
+p { color: #aaa; font-size: 17px; }
+.tag { color: #aaa; letter-spacing: 3px; }
+.links { margin-top: 40px; }
+a { color: #fff; margin-right: 22px; }
+footer {
+  padding: 35px 8%;
+  border-top: 1px solid #292929;
+  color: #888;
+}
+@media(max-width:600px) {
+  h1 { font-size: 38px; }
+  main { margin: 55px auto; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">SAJHA AI.</div>
+</header>
+<main>
+  <div class="tag">INTELLIGENT BUSINESS AUTOMATION</div>
+  <h1>Smarter conversations.<br>Better business.</h1>
+  <p>
+    SAJHA AI is an AI-powered business automation
+    platform designed to help businesses manage
+    customer enquiries, automate messaging and
+    improve customer support.
+  </p>
+  <p>
+    Our goal is to make intelligent automation
+    accessible and practical for growing businesses.
+  </p>
+  <div class="links">
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="mailto:YOUR-EMAIL@example.com">Contact Us</a>
+  </div>
+</main>
+<footer>
+  © 2026 SAJHA AI. All rights reserved.
+</footer>
+</body>
+</html>
